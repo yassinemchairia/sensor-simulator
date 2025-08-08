@@ -56,7 +56,7 @@ def publish_sensor_data(client):
             value = simulate_sensor_value(sensor)
             client.publish(topic, str(value))
             print(f"Published {value} to {topic}")
-        time.sleep(60)  # Publish every 60 seconds
+        time.sleep(0.001)  # Publish every 60 seconds
 
 def main():
     client = connect_mqtt()
